@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080b09">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="Bombeo y colocación de concreto para edificios y obras civiles en Espinar, Cusco.">
+  <title>Compañía BERA | Concreto en Espinar</title>
+  <link rel="icon" href="assets/bera-logo.webp" type="image/webp">
+  
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="experience.css">
+  <link rel="stylesheet" href="recorrido.css">
+  <script src="script.js" defer></script>
+  <script src="experience.js" defer></script>
+  <script src="recorrido.js" defer></script>
+</head>
+<body class="experience framed">
+  <div class="ambient-scene" aria-hidden="true"><div class="ambient-lights"></div><canvas id="ambient-canvas"></canvas></div>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="header">
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#inicio" aria-label="Compañía BERA, inicio">
+        <img src="assets/bera-logo.webp" width="1637" height="1536" alt="">
+        <span class="header-wordmark" aria-hidden="true">
+          <small><span>C</span><span>O</span><span>M</span><span>P</span><span>A</span><span>Ñ</span><span>Í</span><span>A</span></small>
+          <strong><span>B</span><span>E</span><span>R</span><span>A</span></strong>
+        </span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <nav id="menu" aria-label="Navegación principal">
+        <a href="#servicios">Servicios</a>
+        <a href="#aplicaciones">Aplicaciones</a>
+        <a href="#equipo">Equipo</a>
+        <a href="#sede">Sede</a>
+        <a href="#cobertura">Cobertura</a>
+        <a class="button nav-quote" href="#cotizar">Cotizar</a>
+      </nav>
+    </div>
+    <div class="reading-progress" aria-hidden="true"></div>
+  </header>
+
+  <nav class="recorrido-puntos" aria-label="Avance por la página">
+    <progress aria-label="Nivel de avance" max="100" value="0" class="recorrido-progress"></progress>
+    <span class="dot-avance" aria-hidden="true"></span>
+    <a href="#inicio" aria-current="location"><span>Inicio</span></a>
+    <a href="#servicios"><span>Servicios</span></a>
+    <a href="#aplicaciones"><span>Aplicaciones</span></a>
+    <a href="#equipo"><span>Equipo</span></a>
+    <a href="#sede"><span>Sede</span></a>
+    <a href="#cobertura"><span>Cobertura</span></a>
+    <a href="#cotizar"><span>Cotizar</span></a>
+  </nav>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow location"><span></span> ESPINAR, CUSCO</p>
+          <h1 id="hero-title"><span>Bombeo y</span><span>colocación</span><em>de concreto.</em></h1>
+          <p class="hero-summary">Para viviendas, edificios y obras civiles. Coordinamos el equipo y el suministro de concreto premezclado para tu vaciado.</p>
+          <div class="actions">
+            <a class="button button-primary" href="#cotizar">Cotizar un vaciado</a>
+            <a class="button button-outline" href="#servicios">Explorar servicios</a>
+          </div>
+        </div>
+
+        <figure class="hero-frame beam-card" id="hero-equipment">
+          <div class="hero-viewport hero-depth" data-photo-depth>
+            <div class="hero-depth-plane">
+              <img class="hero-depth-photo" src="assets/obra-espinar-v2.webp" alt="Vista lateral cercana de la cabina y la pluma naranja de la autobomba CIFA en obra" width="1920" height="1080" fetchpriority="high">
+              <img class="hero-depth-photo hero-depth-foreground" src="assets/obra-espinar-v2.webp" alt="" width="1920" height="1080" aria-hidden="true">
+            </div>
+          </div>
+          <figcaption>
+            <div class="hero-asset-label"><strong>CIFA MK24.4 Magnum</strong><small>Imagen ilustrativa</small></div>
+            <a class="hero-equipment-link" href="#equipo">Explorar equipo en 3D</a>
+          </figcaption>
+        </figure>
+        <div class="hero-footer">
+          <a class="scroll-link hero-scroll" href="#servicios"><i aria-hidden="true"></i> Explora el recorrido</a>
+          <button id="hero-effects-toggle" type="button" aria-pressed="false">Pausar luces</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="servicios" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">SERVICIOS</p><h2 id="services-title">¿Qué necesita tu obra?</h2></div>
+          <p>Elige el alcance de tu vaciado. Puedes solicitar un servicio específico o combinarlos.</p>
+        </div>
+        <div class="service-grid">
+          <article class="folder beam-card reveal">
+            <button type="button" class="folder-toggle" aria-expanded="false" aria-controls="panel-bombeo">
+              <span class="folder-image"><img src="assets/bombeo-v2.webp" alt="" loading="lazy"></span>
+              <span class="folder-label"><strong>Bombeo</strong><span class="plus" aria-hidden="true"></span></span>
+            </button>
+            <div id="panel-bombeo" class="folder-detail" hidden>
+              <p>Llevamos el concreto hasta el punto de vaciado. Revisamos el acceso, la altura y la distancia para planificar el bombeo.</p>
+              <a href="#cotizar" data-service="Bombeo">Cotizar bombeo</a>
+              <button class="photo-open" type="button" data-photo="assets/bombeo-v2.webp" data-photo-title="Bombeo">Ampliar foto</button>
+            </div>
+          </article>
+          <article class="folder beam-card reveal">
+            <button type="button" class="folder-toggle" aria-expanded="false" aria-controls="panel-colocacion">
+              <span class="folder-image"><img src="assets/colocacion-v2.webp" alt="" loading="lazy"></span>
+              <span class="folder-label"><strong>Colocación</strong><span class="plus" aria-hidden="true"></span></span>
+            </button>
+            <div id="panel-colocacion" class="folder-detail" hidden>
+              <p>Coordinamos la colocación en losas, vigas, columnas, escaleras o cimentaciones según las condiciones de la obra.</p>
+              <a href="#cotizar" data-service="Colocación">Cotizar colocación</a>
+              <button class="photo-open" type="button" data-photo="assets/colocacion-v2.webp" data-photo-title="Colocación">Ampliar foto</button>
+            </div>
+          </article>
+          <article class="folder beam-card reveal">
+            <button type="button" class="folder-toggle" aria-expanded="false" aria-controls="panel-suministro">
+              <span class="folder-image"><img src="assets/suministro-v2.webp" alt="" loading="lazy"></span>
+              <span class="folder-label"><strong>Suministro coordinado</strong><span class="plus" aria-hidden="true"></span></span>
+            </button>
+            <div id="panel-suministro" class="folder-detail" hidden>
+              <p>Coordinamos la compra de concreto premezclado a un productor externo y el despacho de mixers de relevo según el volumen.</p>
+              <a href="#cotizar" data-service="Suministro coordinado">Cotizar suministro</a>
+              <button class="photo-open" type="button" data-photo="assets/suministro-v2.webp" data-photo-title="Suministro coordinado">Ampliar foto</button>
+            </div>
+          </article>
+        </div>
+        <p class="image-note">Imágenes referenciales</p>
+      </div>
+    </section>
+
+    <section class="applications section" id="aplicaciones" aria-labelledby="applications-title">
+      <div class="wrap applications-grid reveal">
+        <figure class="application-photo beam-card">
+          <img src="assets/edificacion-v2.webp" alt="Estructura de concreto con losas, vigas y pilares" loading="lazy">
+          <figcaption>Imagen referencial <button class="photo-open" type="button" data-photo="assets/edificacion-v2.webp" data-photo-title="Aplicaciones en edificaciones">Ampliar foto</button></figcaption>
+        </figure>
+        <div>
+          <p class="eyebrow">APLICACIONES</p>
+          <h2 id="applications-title">Concreto para tu tipo de obra</h2>
+          <ul class="application-list">
+            <li><a href="#cotizar" data-type="Vivienda"><strong>Viviendas</strong><span>Losas, techos y escaleras</span></a></li>
+            <li><a href="#cotizar" data-type="Edificio"><strong>Edificios</strong><span>Vigas, columnas y cimentaciones</span></a></li>
+            <li><a href="#cotizar" data-type="Obra civil"><strong>Obras civiles</strong><span>Muros, alcantarillas y puentes menores</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="equipment section" id="equipo" aria-labelledby="equipment-title">
+      <div class="wrap">
+        <div class="section-head process-heading">
+          <p class="eyebrow">EQUIPO Y PROCESO</p>
+          <h2 id="equipment-title">Transporte y bombeo. <em>Una sola unidad.</em></h2>
+          <p>Explora en 3D la llegada del equipo, el bombeo y el relevo de mixers.</p>
+        </div>
+        <div class="process beam-card reveal" data-active-stage="0">
+          <div class="process-controls" role="group" aria-label="Etapas del vaciado">
+            <button type="button" data-stage-button="0" aria-pressed="true"><span class="stage-light" aria-hidden="true"></span>Llegada</button>
+            <button type="button" data-stage-button="1" aria-pressed="false"><span class="stage-light" aria-hidden="true"></span>Bombeo</button>
+            <button type="button" data-stage-button="2" aria-pressed="false"><span class="stage-light" aria-hidden="true"></span>Relevo</button>
+          </div>
+          <div class="modelo-scene" data-model="proceso">
+              <img class="modelo-poster" src="assets/proceso-poster.webp" alt="Escena del proceso de vaciado">
+              <canvas tabindex="0" aria-label="Escena del proceso de vaciado en 3D" aria-describedby="ayuda-proceso" hidden></canvas>
+              <div class="modelo-tools" hidden>
+                <button type="button" data-orbit aria-pressed="false">Girar en 3D</button>
+                <button type="button" data-zoom="1" aria-label="Acercar">+</button>
+                <button type="button" data-zoom="-1" aria-label="Alejar">−</button>
+                <button type="button" data-reset>Restablecer</button>
+              </div>
+              <p class="modelo-help" id="ayuda-proceso" hidden>Arrastra para girar. También puedes usar las flechas del teclado.</p>
+            </div>
+          <p class="stage-caption" aria-live="polite">La autobomba llega a la obra y se posiciona en el patio de maniobras.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="site-tour section" id="sede" aria-labelledby="tour-title">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div><p class="eyebrow">INFRAESTRUCTURA</p><h2 id="tour-title">Recorre la sede proyectada</h2></div>
+          <p>Explora el lote de 20 × 50 m y elige qué zona conocer. El modelo parte del plano A-01 de Business 2.01.</p>
+        </div>
+        <div class="tour-frame beam-card reveal">
+          <div class="modelo-scene" data-model="sede">
+              <img class="modelo-poster" src="assets/sede-portada.webp" alt="Maqueta de la sede proyectada">
+              <canvas tabindex="0" aria-label="Maqueta de la sede proyectada en 3D" aria-describedby="ayuda-sede" hidden></canvas>
+              <div class="modelo-tools" hidden>
+                <button type="button" data-orbit aria-pressed="false">Girar en 3D</button>
+                <button type="button" data-zoom="1" aria-label="Acercar">+</button>
+                <button type="button" data-zoom="-1" aria-label="Alejar">−</button>
+                <button type="button" data-reset>Restablecer</button>
+              </div>
+              <p class="modelo-help" id="ayuda-sede" hidden>Arrastra para girar. También puedes usar las flechas del teclado.</p>
+            </div>
+          <div class="tour-controls" role="group" aria-label="Zonas de la sede">
+            <button type="button" data-zone="0" aria-pressed="true">Ingreso</button>
+            <button type="button" data-zone="1" aria-pressed="false">Oficinas</button>
+            <button type="button" data-zone="2" aria-pressed="false">Patio y mixers</button>
+            <button type="button" data-zone="3" aria-pressed="false">Almacén y lavado</button>
+            <button type="button" data-zone="4" aria-pressed="false">Expansión</button>
+            <a href="assets/plano-a01.webp" data-photo="assets/plano-a01.webp" data-photo-title="Plano A-01 · Distribución general">Ver plano A-01</a>
+          </div>
+        </div>
+        <p class="zona-caption" aria-live="polite">Acceso vehicular al patio de maniobras y entrada peatonal.</p>
+        <p class="tour-note">Visualización conceptual. El patio prevé la espera y el despacho de mixers. La planta dosificadora corresponde a una posible ampliación.</p>
+      </div>
+    </section>
+
+    <section class="coverage" id="cobertura" aria-labelledby="coverage-title">
+      <div class="wrap coverage-grid reveal">
+        <div><p class="eyebrow">COBERTURA</p><h2 id="coverage-title">Yauri y provincia de Espinar</h2></div>
+        <div class="coverage-panel beam-card">
+          <div class="coverage-switch" role="group" aria-label="Zona de cobertura">
+            <button type="button" data-area="yauri" aria-controls="coverage-note" aria-pressed="true">Yauri</button>
+            <button type="button" data-area="espinar" aria-controls="coverage-note" aria-pressed="false">Provincia de Espinar</button>
+          </div>
+          <p id="coverage-note" aria-live="polite">Describe la ubicación y el ingreso a tu obra en Yauri para evaluar el traslado del equipo.</p>
+          <a href="#cotizar">Preparar una cotización</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote section" id="cotizar" aria-labelledby="quote-title">
+      <div class="wrap quote-grid">
+        <div class="quote-intro reveal">
+          <p class="eyebrow">COTIZACIÓN</p>
+          <h2 id="quote-title">Solicita una cotización para tu obra.</h2>
+          <p>Completa los datos del vaciado. La ficha queda lista para guardar y compartir.</p>
+          <dl class="quote-brief">
+            <div><dt>Servicio</dt><dd>Bombeo, colocación y suministro</dd></div>
+            <div><dt>Cobertura</dt><dd>Yauri y provincia de Espinar</dd></div>
+          </dl>
+        </div>
+        <form id="quote-form" class="quote-form beam-card reveal" aria-label="Preparar solicitud de cotización">
+          <div class="form-progress">
+            <div><strong>Datos de la solicitud</strong><span id="quote-progress-text">0 de 4 datos básicos</span></div>
+            <progress id="quote-progress" value="0" max="4" aria-label="Datos básicos completados"></progress>
+          </div>
+          <div class="fields">
+            <label>Servicio<select name="servicio" required><option value="">Elige un servicio</option><option>Bombeo</option><option>Colocación</option><option>Suministro coordinado</option><option>Servicio combinado</option></select></label>
+            <label>Tipo de obra<select name="obra" required><option value="">Elige el tipo</option><option>Vivienda</option><option>Edificio</option><option>Obra civil</option><option>Otra</option></select></label>
+            <label>Ubicación de la obra<input name="ubicacion" placeholder="Distrito y sector" maxlength="120" required></label>
+            <label>Volumen aproximado (m³)<input name="volumen" type="number" min="0.1" max="100000" step="any" placeholder="Ej. 20" required></label>
+            <label>Fecha prevista <small>(opcional)</small><input name="fecha" type="date"></label>
+            <label>Hora de inicio <small>(opcional)</small><input name="hora" type="time"></label>
+          </div>
+          <details class="technical">
+            <summary>Agregar datos técnicos <small>(opcional)</small></summary>
+            <div class="fields">
+              <label>Resistencia (f’c)<input name="resistencia" placeholder="Valor y unidad" maxlength="50"></label>
+              <label>Asentamiento<input name="asentamiento" placeholder="Valor y unidad" maxlength="50"></label>
+              <label>Tamaño máximo del agregado<input name="agregado" placeholder="Valor y unidad" maxlength="50"></label>
+              <label>Altura de bombeo (m)<input type="number" name="altura" min="0" step="any"></label>
+              <label>Distancia de bombeo (m)<input type="number" name="distancia" min="0" step="any"></label>
+              <label>Condiciones de acceso<input name="acceso" maxlength="150"></label>
+            </div>
+          </details>
+          <button class="button button-primary" type="submit">Preparar solicitud</button>
+          <p class="form-note">El resumen se genera aquí para copiarlo o guardarlo.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <section class="market-strip" aria-labelledby="market-title">
+    <div class="wrap market-head">
+      <div><h2 id="market-title">Ámbitos de servicio</h2><p>Emblemas ilustrativos de entidades y tipos de obra.</p></div>
+      <button class="market-toggle" type="button" aria-pressed="false">Pausar desplazamiento</button>
+    </div>
+    <div class="market-window">
+      <div class="market-track">
+        <ul>
+          <li><span class="market-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="assets/ambitos.svg#vivienda"/></svg></span><span>Construcción de viviendas</span></li>
+          <li><span class="market-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="assets/ambitos.svg#espinar"/></svg></span><span>Municipalidad Provincial de Espinar</span></li>
+          <li><span class="market-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="assets/ambitos.svg#edificio"/></svg></span><span>Edificaciones privadas</span></li>
+          <li><span class="market-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="assets/ambitos.svg#coporaque"/></svg></span><span>Municipalidad Distrital de Coporaque</span></li>
+          <li><span class="market-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="assets/ambitos.svg#civil"/></svg></span><span>Obras civiles</span></li>
+        </ul>
+        <ul aria-hidden="true">
+          <li><span class="market-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="assets/ambitos.svg#vivienda"/></svg></span><span>Construcción de viviendas</span></li>
+          <li><span class="market-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="assets/ambitos.svg#espinar"/></svg></span><span>Municipalidad Provincial de Espinar</span></li>
+          <li><span class="market-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="assets/ambitos.svg#edificio"/></svg></span><span>Edificaciones privadas</span></li>
+          <li><span class="market-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="assets/ambitos.svg#coporaque"/></svg></span><span>Municipalidad Distrital de Coporaque</span></li>
+          <li><span class="market-mark"><svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><use href="assets/ambitos.svg#civil"/></svg></span><span>Obras civiles</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <footer class="footer" id="contacto">
+    <div class="wrap footer-grid">
+      <div class="footer-brand-info">
+        <a class="brand" href="#inicio" aria-label="Compañía BERA, inicio"><img src="assets/bera-logo.webp" width="1637" height="1536" alt="Compañía BERA. Construimos un mundo mejor"></a>
+        <div><strong>Compañía BERA</strong><p>Soluciones de concreto para viviendas, edificaciones y obras civiles.</p></div>
+      </div>
+      <div class="footer-location">
+        <h2>Ubicación referencial</h2>
+        <p>Yauri, provincia de Espinar<br>Cusco, Perú</p>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Yauri%2C+Espinar%2C+Cusco%2C+Per%C3%BA" target="_blank" rel="noopener">Ver Yauri en el mapa</a>
+      </div>
+      <div class="footer-support">
+        <h2>Atención</h2>
+        <a href="#cotizar">Preparar una cotización</a>
+        <a href="reclamaciones.html">Libro de Reclamaciones</a>
+      </div>
+      <a class="proposal-link beam-card" href="propuesta.html">
+        <svg viewBox="0 0 32 32" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 3h11l5 5v21H8zM19 3v6h5M12 16h8m-8 5h8"/></svg>
+        <span><strong>Propuesta empresarial</strong><small>Business 2.01 · Leer en línea</small></span>
+      </a>
+    </div>
+    <div class="wrap footer-tools">
+      <button id="effects-toggle" type="button" aria-pressed="false">Pausar efectos</button>
+      <a href="#inicio">Volver arriba</a>
+    </div>
+  </footer>
+
+  <dialog id="photo-dialog" class="photo-dialog" aria-labelledby="photo-title">
+    <form method="dialog" class="dialog-head"><h2 id="photo-title">Imagen referencial</h2><button class="dialog-close" type="submit" aria-label="Cerrar imagen">×</button></form>
+    <img id="photo-expanded" alt="">
+  </dialog>
+  <dialog id="quote-dialog" aria-labelledby="dialog-title">
+    <form method="dialog" class="dialog-head"><h2 id="dialog-title">Solicitud de cotización</h2><button class="dialog-close" type="submit" aria-label="Cerrar">×</button></form>
+    <label for="quote-output">Resumen de tu obra</label>
+    <textarea id="quote-output" rows="8" readonly></textarea>
+    <div class="actions"><button class="button button-primary" id="copy-quote" type="button">Copiar resumen</button><button class="button button-outline" id="save-quote" type="button">Guardar resumen</button></div>
+    <p id="quote-status" class="form-note" role="status"></p>
+  </dialog>
+</body>
+</html>

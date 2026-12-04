@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <symbol id="vivienda" viewBox="0 0 64 64">
+    <path d="M10 30 32 11l22 19M16 27v25h32V27M27 52V37h10v15" stroke="#51f66b"/>
+    <path d="M22 32h5m10 0h5M43 20v-5h6v10" stroke="#f4f8f4"/>
+  </symbol>
+  <symbol id="espinar" viewBox="0 0 64 64">
+    <path d="M32 8c7 5 15 7 22 7v18c0 10-8 18-22 24C18 51 10 43 10 33V15c7 0 15-2 22-7Z" stroke="#f4f8f4"/>
+    <path d="m18 37 10-15 6 9 5-6 7 12H18Zm8 8h12" stroke="#51f66b"/>
+  </symbol>
+  <symbol id="edificio" viewBox="0 0 64 64">
+    <path d="M15 53V17h21v36m0 0V26h13v27M9 53h46" stroke="#51f66b"/>
+    <path d="M22 24h6m-6 8h6m-6 8h6m14-7h2m-2 8h2" stroke="#f4f8f4"/>
+  </symbol>
+  <symbol id="coporaque" viewBox="0 0 64 64">
+    <path d="M32 8c7 5 15 7 22 7v18c0 10-8 18-22 24C18 51 10 43 10 33V15c7 0 15-2 22-7Z" stroke="#51f66b"/>
+    <path d="M18 36c5-6 10-6 14-1 4 5 9 5 14-1M18 44c5-6 10-6 14-1 4 5 9 5 14-1" stroke="#f4f8f4"/>
+    <circle cx="32" cy="22" r="4" stroke="#f4f8f4"/>
+  </symbol>
+  <symbol id="civil" viewBox="0 0 64 64">
+    <path d="M9 44h46M10 31h44M14 31v13m36-13v13m-29 0c0-11 5-16 11-16s11 5 11 16" stroke="#51f66b"/>
+    <path d="M13 24h38m-32 0v7m13-7v7m13-7v7M10 52c6-4 11-4 17 0s11 4 17 0l6-2" stroke="#f4f8f4"/>
+  </symbol>
+</svg>

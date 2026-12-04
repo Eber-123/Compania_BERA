@@ -1,0 +1,23 @@
+.propuesta-lector { max-width: 59rem; margin-inline: auto; }
+.propuesta-paginas {
+  display: grid;
+  gap: clamp(.75rem, 2.3vw, 1.45rem);
+  padding: 0;
+  list-style: none;
+}
+.propuesta-paginas li {
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #b3cbb3;
+  border-radius: .25rem;
+}
+.propuesta-paginas img {
+  display: block;
+  width: 100%;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+}
+@media print {
+  .propuesta-lector { display: none; }
+}
